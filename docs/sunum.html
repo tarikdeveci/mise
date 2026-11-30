@@ -620,13 +620,13 @@ figcaption{
       Basamaklar yukarıdan aşağı sırayla deneniyor. Bir basamak kesin cevabı
       verdiği anda merdiven duruyor; <strong>altındaki basamaklar hiç
       çalışmıyor</strong>, parası da ödenmiyor. Aşağı indikçe maliyet artıyor,
-      kesinlik azalıyor. Tipik bir metin öğünü üçüncü basamakta çıkıyor: yani
-      modelin üstündeki dört basamak trafiğin %96,5'ini tek başına karşılıyor.
+      kesinlik azalıyor. Tipik bir metin öğünü üçüncü basamakta çıkıyor, modelin
+      üstündeki basamaklarda.
     </figcaption>
   </figure>
   <div class="notes">
     <b>Konuşmacı notu</b>
-    Üç şey birden çözüyor: maliyet (%96,5'te model çağrılmıyor), determinizm
+    Üç şey birden çözüyor: maliyet (ucuz basamaklar önce), determinizm
     (1–4 saf fonksiyon, aynı girdi aynı çıktı), ve denetlenebilirlik (hangi
     basamağın cevapladığı kayıtta ve arayüzde duruyor). Porsiyon merdiveni de
     aynı şekle sahip — 7 basamak, tartılmış kütleden model tahminine.
@@ -872,7 +872,6 @@ nutrition  1 kcal/100g × 110 g / 100 → <span class="a">0,88</span> · <span c
   <span class="c">COVERAGE / COST</span>
   auto-logged                    <span class="r">43.5%</span>  hiç soru sorulmadı
   precision when auto-logged     <span class="g">100%</span>
-  deterministic resolutions      <span class="a">96.5%</span>  model çağrısı yok
   latency p50 / p95          <span class="a">0 / 3 ms</span>
 
   <span class="c">BY STRATUM</span>
@@ -950,9 +949,8 @@ nutrition  1 kcal/100g × 110 g / 100 → <span class="a">0,88</span> · <span c
     <div class="row"><span class="k">Fotoğraf</span><span class="d">Korpus katmanı geldiğinde 12–16 s'den yükseldi</span><span class="v no">14–37 s</span></div>
   </div>
   <p>
-    Çözümlemelerin <strong>%96,5'i modele hiç uğramıyor.</strong> Yani yavaşlık
-    sadece fotoğraf yolunda; doğru yeri hızlandırmak için önce bu ayrımı görmek
-    gerekiyor.
+    Yavaşlık sadece fotoğraf yolunda; doğru yeri hızlandırmak için önce bu
+    ayrımı görmek gerekiyor.
   </p>
   <p class="pull">Kullanıcıya birkaç saniyeden pahalıya patlayan şey, <em>boşuna sorulan sorudur.</em></p>
   <div class="notes">
@@ -1182,7 +1180,6 @@ nutrition  1 kcal/100g × 110 g / 100 → <span class="a">0,88</span> · <span c
   <div class="stat-row">
     <div class="stat hi"><b>%0</b><span>uydurulmuş besin değeri</span></div>
     <div class="stat hi"><b>%100</b><span>gerçek, gösterilen aralıkta</span></div>
-    <div class="stat"><b>%96,5</b><span>modelsiz çözülen</span></div>
     <div class="stat"><b>215</b><span>test · 2,63 s</span></div>
   </div>
   <div class="notes">
